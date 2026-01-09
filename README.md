@@ -9,7 +9,7 @@
 
 ### 🚀 Featured Project
 
-#### [网络空间安全中的机器学习方法 (ML for Security)](https://github.com/datawhalechina/ml-for-security)
+#### [Machine Learning for Cybersecurity / 网络空间安全中的机器学习方法](https://github.com/datawhalechina/ml-for-security)
 
 A comprehensive project systematically organizing machine learning methods in various cybersecurity domains, based on learning at the University of Chinese Academy of Sciences.
 
@@ -27,8 +27,8 @@ A comprehensive project systematically organizing machine learning methods in va
 - 🔄 Regular updates with team learning sessions
 - 🤝 Open for contributions
 
-[![Stars](https://img.shields.io/github/stars/datawhalechina/ml-for-security?style=social)](https://github.com/datawhalechina/ml-for-security)
-[![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-lightgrey)](http://creativecommons.org/licenses/by-nc-sa/4.0/)
+[![GitHub stars for ml-for-security](https://img.shields.io/github/stars/datawhalechina/ml-for-security?style=social)](https://github.com/datawhalechina/ml-for-security)
+[![CC BY-NC-SA 4.0 License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-lightgrey)](http://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 ---
 
